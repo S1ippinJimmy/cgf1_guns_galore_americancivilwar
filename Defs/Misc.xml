@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Defs>
+    <MVCF.ModDef>
+        <defName>cgf1_gunsgalore_americancivilwar</defName>
+        <label>Guns Galore - American Civil War</label>
+        <description>MVCF compatibility</description>
+        <ActivateFeatures>
+            <li>ExtraEquipmentVerbs</li>
+            <li>IntegratedToggle</li>
+        </ActivateFeatures>
+    </MVCF.ModDef>
+</Defs>
